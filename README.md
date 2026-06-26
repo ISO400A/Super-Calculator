@@ -34,8 +34,6 @@ Super-Calculator/
 ├── icon.ico
 ├── README.md
 ├── .gitignore
-└── screenshots/
-    └── main.png
 ```
 ---
 
