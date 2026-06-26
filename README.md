@@ -4,7 +4,6 @@
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python">
   <img src="https://img.shields.io/badge/GUI-Tkinter-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/Version-1.0-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/License-MIT-red?style=for-the-badge">
 </p>
 
 <p align="center">
