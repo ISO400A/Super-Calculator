@@ -52,7 +52,7 @@ Super-Calculator/
 
 Discord : **iso400a**
 
-GitHub : https://github.com/TonPseudo
+GitHub : https://github.com/iso400a
 
 
 
